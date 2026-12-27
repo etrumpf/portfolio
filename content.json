@@ -1,9 +1,4 @@
 {
-  "form_key": "",
-  "about": {
-    "en": "I am interested in the tension between what we see and how we interpret it.\nMy approach to photography is instinctive, graphic and narrative. I see the world as raw material, looking beyond the obvious to find unexpected compositions, contrasts and perspectives.\nWith a background in photography, graphic design and art direction, I approach images as a visual language, where framing and context can shift the meaning of reality. I am less interested in providing answers than in leaving room for interpretation.",
-    "fr": "Je m’intéresse à l’écart entre ce que l’on voit et ce que l’on croit voir.\nMon approche est instinctive, graphique et narrative. J’observe le réel pour en saisir les contrastes, les décalages et les compositions inattendues.\nMon parcours en photographie, design graphique et direction artistique a façonné mon regard. J’envisage l’image comme un langage capable de déplacer la perception et de proposer une autre lecture du réel. Je cherche moins à raconter qu’à suggérer, laissant à chacun la liberté d’imaginer sa propre histoire."
-  },
   "collections": [
     {
       "name": "Somewhere",
@@ -75,5 +70,10 @@
       "in_home": true,
       "photos": []
     }
-  ]
+  ],
+  "about": {
+    "en": "I am interested in the tension between what we see and how we interpret it.\nMy approach to photography is instinctive, graphic and narrative. I see the world as raw material, looking beyond the obvious to find unexpected compositions, contrasts and perspectives.\nWith a background in photography, graphic design and art direction, I approach images as a visual language, where framing and context can shift the meaning of reality. I am less interested in providing answers than in leaving room for interpretation.",
+    "fr": "Je m’intéresse à l’écart entre ce que l’on voit et ce que l’on croit voir.\nMon approche est instinctive, graphique et narrative. J’observe le réel pour en saisir les contrastes, les décalages et les compositions inattendues.\nMon parcours en photographie, design graphique et direction artistique a façonné mon regard. J’envisage l’image comme un langage capable de déplacer la perception et de proposer une autre lecture du réel. Je cherche moins à raconter qu’à suggérer, laissant à chacun la liberté d’imaginer sa propre histoire."
+  },
+  "form_key": "209863c1-dcfc-4465-b99e-bb52b521e077"
 }
