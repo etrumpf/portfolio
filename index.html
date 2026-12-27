@@ -47,6 +47,12 @@ img{-webkit-user-drag:none;-webkit-touch-callout:none;user-select:none;pointer-e
 #full img.v{width:auto;height:100%}
 #full .empty{position:absolute;left:calc(50% - 464px);top:calc(50% - 464px);width:928px;height:928px;background:#0ff}
 .m #full .empty{left:calc(50% - 184px);top:calc(50% - 327px);width:368px;height:552px}
+#close{display:none}
+@media (hover:hover){.col a{transition:transform .2s ease}.col a:hover{transform:scale(1.2)}#l a{transform-origin:left center}#r a{transform-origin:right center}}
+.m.coll .p{display:none}
+.m.coll #close{display:flex;align-items:center;justify-content:center;position:absolute;right:5px;top:8px;width:44px;height:44px;font-size:36px;z-index:4}
+.m.coll #box{left:0;top:60px;width:100%;height:calc(100% - 140px)}
+.m.coll .nav{top:auto;bottom:20px}.m.coll #prev{left:17px}.m.coll #next{right:17px}
 </style></head><body><div id="s"></div>
 <script>
 const $=q=>document.querySelector(q),s=$('#s');
@@ -65,7 +71,7 @@ function go(view,src,dir){const old=view.lastChild,n=slide(src);n.style.transfor
 n.style.transform='';old.style.transform=`translateX(${-100*dir}%)`;setTimeout(()=>old.remove(),800)}
 function render(){
  clearTimeout(timer);run++;keys=null;const me=run,t=T[lang],h=decodeURIComponent(location.hash.slice(1)),dark=h=='profile'||h=='contact';
- document.body.classList.toggle('dark',dark);document.documentElement.lang=lang;
+ document.body.classList.toggle('dark',dark);document.body.classList.toggle('coll',!!h&&!dark);document.documentElement.lang=lang;
  const link=(txt,to,on)=>el('a',{href:'#'+to,textContent:txt,className:on?'on':''});
  const list=(side,id)=>{const c=D.collections.filter(c=>c.column==side).slice(0,7);return el('nav',{id,className:'p col'+(c.length>5?' many':'')},...c.map(c=>link(c.name,slug(c.name),h==slug(c.name))))};
  const name=link('eric trumpf','');name.id='name';name.className='p';
@@ -76,6 +82,7 @@ function render(){
  if(h=='profile')return s.append(el('div',{className:'txt'},el('p',{textContent:D.about[lang]})));
  if(h=='contact')return contact(t);
  if(!h)return home(me);
+ s.append(el('a',{id:'close',href:'#',textContent:'×',ariaLabel:'close'}));
  const col=D.collections.find(c=>slug(c.name)==h),view=el('div',{id:'view'});s.append(el('div',{id:'box'},view));
  if(col){const p=col.photos||[],n=p.length;let i=0;view.append(slide(p[0]));if(n<2)return;
   const two=x=>String((x+n)%n+1).padStart(2,'0'),a=el('b'),b=el('b'),up=()=>{a.textContent=two(i-1);b.textContent=two(i+1)};
