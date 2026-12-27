@@ -148,45 +148,6 @@
       "color": "#00ffff",
       "photos": [],
       "in_home": false
-    },
-    {
-      "name": "Montréal",
-      "column": "right",
-      "color": "#ff00ff",
-      "photos": [],
-      "in_home": true
-    },
-    {
-      "name": "New York",
-      "column": "right",
-      "color": "#ff0000",
-      "photos": [],
-      "in_home": true
-    },
-    {
-      "name": "Paris",
-      "column": "right",
-      "color": "#00ff00",
-      "photos": [],
-      "in_home": true
-    },
-    {
-      "name": "Nice",
-      "column": "right",
-      "color": "#0000ff",
-      "photos": [
-        "/uploads/NICE_.webp",
-        "/uploads/NICE_2.webp",
-        "/uploads/NICE_3.webp"
-      ],
-      "in_home": true
-    },
-    {
-      "name": "Cascais",
-      "column": "right",
-      "color": "#e6ff00",
-      "photos": [],
-      "in_home": true
     }
   ],
   "about": {
