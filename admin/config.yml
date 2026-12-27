@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: etrumpf/portfolio
+  repo: TON-COMPTE/portfolio   # à remplacer
   branch: main
 media_folder: uploads
 public_folder: /uploads
@@ -17,6 +17,15 @@ collections:
         label: Contenu du site
         file: content.json
         fields:
+          - name: home
+            label: "Photos de la page d'accueil (glisser pour changer l'ordre)"
+            label_singular: Photo
+            widget: list
+            required: false
+            summary: "{{collection}}"
+            fields:
+              - { name: photo, label: Photo, widget: image }
+              - { name: collection, label: Collection (titre et couleur), widget: relation, collection: site, file: content, value_field: "collections.*.name", search_fields: ["collections.*.name"] }
           - name: collections
             label: Collections (l'ordre ici = l'ordre dans les menus et l'animation)
             label_singular: Collection
@@ -26,7 +35,6 @@ collections:
               - { name: name, label: Nom, widget: string }
               - { name: column, label: "Colonne (7 maximum par côté)", widget: select, options: [{label: Gauche, value: left}, {label: Droite, value: right}] }
               - { name: color, label: Couleur du titre, widget: select, options: ["#ff0000", "#00ff00", "#0000ff", "#e6ff00", "#00ffff", "#ff00ff"] }
-              - { name: in_home, label: Dans l'animation d'accueil, widget: boolean, required: false }
               - { name: photos, label: "Photos (glisser pour changer l'ordre)", widget: image, multiple: true, required: false }
           - name: about
             label: Bio
