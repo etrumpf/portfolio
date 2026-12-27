@@ -1,5 +1,14 @@
 {
-  "home": [],
+  "home": [
+    {
+      "photo": "/uploads/1-SOMEWHERE_5.webp",
+      "collection": "Somewhere"
+    },
+    {
+      "photo": "/uploads/2-NOWHERE_7.webp",
+      "collection": "Nowhere"
+    }
+  ],
   "collections": [
     {
       "name": "Somewhere",
