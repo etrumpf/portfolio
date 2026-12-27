@@ -61,7 +61,11 @@
       "column": "right",
       "color": "#0000ff",
       "in_home": true,
-      "photos": []
+      "photos": [
+        "/uploads/NICE_.webp",
+        "/uploads/NICE_2.webp",
+        "/uploads/NICE_3.webp"
+      ]
     },
     {
       "name": "Cascais",
