@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: TON-COMPTE/portfolio   # à remplacer
+  repo: etrumpf/portfolio
   branch: main
 media_folder: uploads
 public_folder: /uploads
