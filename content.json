@@ -1,78 +1,97 @@
 {
+  "home": [],
   "collections": [
     {
       "name": "Somewhere",
       "column": "left",
       "color": "#ff0000",
-      "in_home": false,
-      "photos": []
+      "photos": [
+        "/uploads/1-SOMEWHERE_1.webp",
+        "/uploads/1-SOMEWHERE_2.webp",
+        "/uploads/1-SOMEWHERE_3.webp",
+        "/uploads/1-SOMEWHERE_4.webp",
+        "/uploads/1-SOMEWHERE_5.webp",
+        "/uploads/1-SOMEWHERE_6.webp",
+        "/uploads/1-SOMEWHERE_7.webp",
+        "/uploads/1-SOMEWHERE_8.webp",
+        "/uploads/1-SOMEWHERE_9.webp",
+        "/uploads/1-SOMEWHERE_10.webp",
+        "/uploads/1-SOMEWHERE_11.webp",
+        "/uploads/1-SOMEWHERE_12.webp",
+        "/uploads/1-SOMEWHERE_13.webp",
+        "/uploads/1-SOMEWHERE_14.webp",
+        "/uploads/1-SOMEWHERE_15.webp",
+        "/uploads/1-SOMEWHERE_16.webp",
+        "/uploads/1-SOMEWHERE_17.webp"
+      ],
+      "in_home": false
     },
     {
       "name": "Nowhere",
       "column": "left",
       "color": "#00ff00",
-      "in_home": false,
-      "photos": []
+      "photos": [],
+      "in_home": false
     },
     {
       "name": "Elsewhere",
       "column": "left",
       "color": "#0000ff",
-      "in_home": false,
-      "photos": []
+      "photos": [],
+      "in_home": false
     },
     {
       "name": "Everywhere",
       "column": "left",
       "color": "#e6ff00",
-      "in_home": false,
-      "photos": []
+      "photos": [],
+      "in_home": false
     },
     {
       "name": "Portraits",
       "column": "left",
       "color": "#00ffff",
-      "in_home": false,
-      "photos": []
+      "photos": [],
+      "in_home": false
     },
     {
       "name": "Montréal",
       "column": "right",
       "color": "#ff00ff",
-      "in_home": true,
-      "photos": []
+      "photos": [],
+      "in_home": true
     },
     {
       "name": "New York",
       "column": "right",
       "color": "#ff0000",
-      "in_home": true,
-      "photos": []
+      "photos": [],
+      "in_home": true
     },
     {
       "name": "Paris",
       "column": "right",
       "color": "#00ff00",
-      "in_home": true,
-      "photos": []
+      "photos": [],
+      "in_home": true
     },
     {
       "name": "Nice",
       "column": "right",
       "color": "#0000ff",
-      "in_home": true,
       "photos": [
         "/uploads/NICE_.webp",
         "/uploads/NICE_2.webp",
         "/uploads/NICE_3.webp"
-      ]
+      ],
+      "in_home": true
     },
     {
       "name": "Cascais",
       "column": "right",
       "color": "#e6ff00",
-      "in_home": true,
-      "photos": []
+      "photos": [],
+      "in_home": true
     }
   ],
   "about": {
