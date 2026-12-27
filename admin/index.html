@@ -47,11 +47,17 @@ img{-webkit-user-drag:none;-webkit-touch-callout:none;user-select:none;pointer-e
 #full img.v{width:auto;height:100%}
 #full .empty{position:absolute;left:calc(50% - 464px);top:calc(50% - 464px);width:928px;height:928px;background:#0ff}
 .m #full .empty{left:calc(50% - 184px);top:calc(50% - 327px);width:368px;height:552px}
-#close{display:none}
+#close,#burger,#shut,#veil{display:none}
+.m.coll #burger{display:block;position:absolute;left:8px;top:8px;width:44px;height:44px;z-index:4}
+#burger::before{content:'';position:absolute;left:9px;top:14px;width:24px;height:15px;border-block:1px solid #7d7d7d;background:linear-gradient(#7d7d7d,#7d7d7d) 0 50%/100% 1px no-repeat}
+.m.coll.menu #veil{display:block;position:absolute;inset:0;background:#fff;z-index:5}
+.m.coll.menu .p{display:block;z-index:6}
+.m.coll.menu #top{display:flex;top:70px;z-index:6}
+.m.coll.menu #shut{display:flex;align-items:center;justify-content:center;position:absolute;right:5px;top:8px;width:44px;height:44px;z-index:7}
 @media (hover:hover){.col a{transition:transform .2s ease}.col a:hover{transform:scale(1.2)}#l a{transform-origin:left center}#r a{transform-origin:right center}}
 .m.coll .p,.m.coll #top{display:none}
-#close::before,#close::after{content:'';position:absolute;width:24px;height:1px;background:#7d7d7d;transform:rotate(45deg)}
-#close::after{transform:rotate(-45deg)}
+#close::before,#close::after,#shut::before,#shut::after{content:'';position:absolute;width:24px;height:1px;background:#7d7d7d;transform:rotate(45deg)}
+#close::after,#shut::after{transform:rotate(-45deg)}
 .m.coll #close{display:flex;align-items:center;justify-content:center;position:absolute;right:5px;top:8px;width:44px;height:44px;z-index:4}
 .m.coll #box{left:0;top:60px;width:100%;height:calc(100% - 140px)}
 .m.coll .nav{top:auto;bottom:20px}.m.coll #prev{left:17px}.m.coll #next{right:17px}
@@ -84,7 +90,8 @@ function render(){
  if(h=='profile')return s.append(el('div',{className:'txt'},el('p',{textContent:D.about[lang]})));
  if(h=='contact')return contact(t);
  if(!h)return home(me);
- s.append(el('a',{id:'close',href:'#',ariaLabel:'close'}));
+ const menu=on=>document.body.classList.toggle('menu',on);
+ s.append(el('a',{id:'close',href:'#',ariaLabel:'close'}),el('button',{id:'burger',ariaLabel:'menu',onclick:()=>menu(true)}),el('div',{id:'veil'}),el('button',{id:'shut',ariaLabel:'close menu',onclick:()=>menu(false)}));
  const col=D.collections.find(c=>slug(c.name)==h),view=el('div',{id:'view'});s.append(el('div',{id:'box'},view));
  if(col){const p=col.photos||[],n=p.length;let i=0;view.append(slide(p[0]));if(n<2)return;
   const two=x=>String((x+n)%n+1).padStart(2,'0'),a=el('b'),b=el('b'),up=()=>{a.textContent=two(i-1);b.textContent=two(i+1)};
@@ -115,7 +122,7 @@ function contact(t){
   if(!(await r.json()).success)throw 0;f.reset();out.textContent=t.ok}catch(x){out.textContent=t.ko}btn.disabled=false};
  s.append(f);
 }
-addEventListener('resize',fit);addEventListener('contextmenu',e=>{if(e.target.closest('#full,#box'))e.preventDefault()});addEventListener('dragstart',e=>e.preventDefault());addEventListener('hashchange',render);
+addEventListener('resize',fit);addEventListener('contextmenu',e=>{if(e.target.closest('#full,#box'))e.preventDefault()});addEventListener('dragstart',e=>e.preventDefault());addEventListener('hashchange',()=>{document.body.classList.remove('menu');render()});s.addEventListener('click',e=>{if(e.target.closest('a'))document.body.classList.remove('menu')});
 addEventListener('keydown',e=>{if(keys&&e.key=='ArrowRight')keys(1);if(keys&&e.key=='ArrowLeft')keys(-1)});
 fit();fetch('content.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;render()});
 </script></body></html>
