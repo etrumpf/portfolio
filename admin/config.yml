@@ -1,0 +1,37 @@
+backend:
+  name: github
+  repo: etrumpf/portfolio
+  branch: main
+media_folder: uploads
+public_folder: /uploads
+media_libraries:
+  default:
+    config:
+      transformations:
+        raster_image: { format: webp, quality: 85, width: 2400, height: 2400 }
+collections:
+  - name: site
+    label: Site
+    files:
+      - name: content
+        label: Contenu du site
+        file: content.json
+        fields:
+          - name: collections
+            label: Collections (l'ordre ici = l'ordre dans les menus et l'animation)
+            label_singular: Collection
+            widget: list
+            summary: "{{name}}"
+            fields:
+              - { name: name, label: Nom, widget: string }
+              - { name: column, label: "Colonne (7 maximum par côté)", widget: select, options: [{label: Gauche, value: left}, {label: Droite, value: right}] }
+              - { name: color, label: Couleur du titre, widget: select, options: ["#ff0000", "#00ff00", "#0000ff", "#e6ff00", "#00ffff", "#ff00ff"] }
+              - { name: in_home, label: Dans l'animation d'accueil, widget: boolean, required: false }
+              - { name: photos, label: "Photos (glisser pour changer l'ordre)", widget: image, multiple: true, required: false }
+          - name: about
+            label: Bio
+            widget: object
+            fields:
+              - { name: en, label: Anglais, widget: text }
+              - { name: fr, label: Français, widget: text }
+          - { name: form_key, label: Clé Web3Forms (formulaire de contact), widget: string, required: false }
