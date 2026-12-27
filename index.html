@@ -49,8 +49,10 @@ img{-webkit-user-drag:none;-webkit-touch-callout:none;user-select:none;pointer-e
 .m #full .empty{left:calc(50% - 184px);top:calc(50% - 327px);width:368px;height:552px}
 #close{display:none}
 @media (hover:hover){.col a{transition:transform .2s ease}.col a:hover{transform:scale(1.2)}#l a{transform-origin:left center}#r a{transform-origin:right center}}
-.m.coll .p{display:none}
-.m.coll #close{display:flex;align-items:center;justify-content:center;position:absolute;right:5px;top:8px;width:44px;height:44px;font-size:36px;z-index:4}
+.m.coll .p,.m.coll #top{display:none}
+#close::before,#close::after{content:'';position:absolute;width:24px;height:1px;background:#7d7d7d;transform:rotate(45deg)}
+#close::after{transform:rotate(-45deg)}
+.m.coll #close{display:flex;align-items:center;justify-content:center;position:absolute;right:5px;top:8px;width:44px;height:44px;z-index:4}
 .m.coll #box{left:0;top:60px;width:100%;height:calc(100% - 140px)}
 .m.coll .nav{top:auto;bottom:20px}.m.coll #prev{left:17px}.m.coll #next{right:17px}
 </style></head><body><div id="s"></div>
@@ -82,7 +84,7 @@ function render(){
  if(h=='profile')return s.append(el('div',{className:'txt'},el('p',{textContent:D.about[lang]})));
  if(h=='contact')return contact(t);
  if(!h)return home(me);
- s.append(el('a',{id:'close',href:'#',textContent:'×',ariaLabel:'close'}));
+ s.append(el('a',{id:'close',href:'#',ariaLabel:'close'}));
  const col=D.collections.find(c=>slug(c.name)==h),view=el('div',{id:'view'});s.append(el('div',{id:'box'},view));
  if(col){const p=col.photos||[],n=p.length;let i=0;view.append(slide(p[0]));if(n<2)return;
   const two=x=>String((x+n)%n+1).padStart(2,'0'),a=el('b'),b=el('b'),up=()=>{a.textContent=two(i-1);b.textContent=two(i+1)};
