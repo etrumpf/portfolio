@@ -2,11 +2,35 @@
   "home": [
     {
       "photo": "/uploads/1-SOMEWHERE_5.webp",
+      "title": "",
+      "color": "#ff0000",
       "collection": "Somewhere"
     },
     {
       "photo": "/uploads/2-NOWHERE_7.webp",
+      "title": "",
+      "color": "#ff0000",
       "collection": "Nowhere"
+    },
+    {
+      "photo": "/uploads/1-SOMEWHERE_6.webp",
+      "title": "",
+      "color": "#ff0000"
+    },
+    {
+      "photo": "/uploads/1-SOMEWHERE_7.webp",
+      "title": "",
+      "color": "#ff0000"
+    },
+    {
+      "photo": "/uploads/1-SOMEWHERE_16.webp",
+      "title": "",
+      "color": "#ff0000"
+    },
+    {
+      "photo": "/uploads/2-NOWHERE_12.webp",
+      "title": "",
+      "color": "#ff0000"
     }
   ],
   "collections": [
