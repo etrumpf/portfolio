@@ -2,7 +2,7 @@
   "home": [
     {
       "photo": "/uploads/1-SOMEWHERE_2.webp",
-      "title": "",
+      "title": "NEW YORK",
       "color": "#ff0000"
     },
     {
@@ -39,6 +39,11 @@
       "photo": "/uploads/1-SOMEWHERE_16.webp",
       "title": "",
       "color": "#ff0000"
+    },
+    {
+      "photo": "/uploads/2-NOWHERE_18.webp",
+      "title": "NOWHERE",
+      "color": "#ff00ff"
     }
   ],
   "collections": [
