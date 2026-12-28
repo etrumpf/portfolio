@@ -1,6 +1,12 @@
 {
   "home": [
     {
+      "photo": "/uploads/TEST-ANIM_STILL2.gif",
+      "photo_mobile": "",
+      "title": "",
+      "color": "#ff0000"
+    },
+    {
       "photo": "/uploads/1-SOMEWHERE_6.webp",
       "photo_mobile": "/uploads/0b-HOMEPAGE-MOB-SWAP_.webp",
       "title": "",
