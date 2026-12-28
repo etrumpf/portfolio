@@ -84,6 +84,10 @@ img{-webkit-user-drag:none;-webkit-touch-callout:none;user-select:none;pointer-e
 .snd .pa,.playing .snd .pl{display:none}.playing .snd .pa{display:inline}
 #mm .snd svg{width:16px;height:20px;vertical-align:-3px}
 @media (hover:hover){#s .snd:hover,#s #send:hover{color:#00ff00}}
+@media (hover:hover){.dark #s #name,.dark #s #photo,.dark #s #top a,.dark #s #top button,.dark #s .col a{transition:transform .2s ease,color .2s ease}
+.dark #s #name:hover,.dark #s #top a:hover,.dark #s #top button:hover,.dark #s .col a:hover{transform:scale(1.2);color:#00ff00}
+.dark #s #name{transform-origin:left center}.dark #s #photo:hover{transform:translateX(-50%) scale(1.2);color:#00ff00}}
+.m.home .col{display:none}
 </style></head><body><div id="s"></div>
 <script>
 const $=q=>document.querySelector(q),s=$('#s');
