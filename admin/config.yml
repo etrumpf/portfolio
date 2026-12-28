@@ -27,7 +27,7 @@ collections:
               - { name: photo, label: Photo, widget: image }
               - { name: photo_mobile, label: Photo mobile (facultative), widget: image, required: false }
               - { name: title, label: Titre affiché sur la photo, widget: string, required: false }
-              - { name: color, label: Couleur du titre, widget: select, default: "#ff0000", options: ["#ff0000", "#00ff00", "#0000ff", "#e6ff00", "#00ffff", "#ff00ff"] }
+              - { name: color, label: Couleur du titre, widget: select, default: "#ff0000", options: [{label: "🟥 Rouge", value: "#ff0000"}, {label: "🟩 Vert", value: "#00ff00"}, {label: "🟦 Bleu", value: "#0000ff"}, {label: "🟨 Jaune", value: "#e6ff00"}, {label: "🩵 Cyan", value: "#00ffff"}, {label: "🩷 Magenta", value: "#ff00ff"}] }
           - { name: speeds, label: "Durées d'affichage à l'accueil, en secondes", hint: "Exemple : 0,5 ; 1 ; 1,5", widget: string, required: false }
           - name: collections
             label: Collections (l'ordre ici = l'ordre dans les menus et l'animation)
