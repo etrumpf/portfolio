@@ -108,13 +108,15 @@ async function home(me){
  const list=(D.home||[]).filter(x=>x.photo);
  const full=el('div',{id:'full'}),title=el('div',{id:'title'});s.append(full,title);
  if(!list.length)return;
+ const read=v=>String(v||'').split(/[;\s_\/-]+/).map(x=>parseFloat(x.replace(',','.'))).filter(x=>x>0).map(x=>Math.max(340,x*1000));
+ let speeds=read(new URLSearchParams(location.search).get('v'));if(!speeds.length)speeds=read(D.speeds);if(!speeds.length)speeds=[500,1000,1500];
  const imgs=list.map(x=>{const i=new Image();i.src=x.photo;i.alt='';return i});let i=0,cur;
  full.onclick=()=>{const c=D.collections.find(c=>slug(c.name)==slug(cur||''));if(c)location.hash=slug(c.name)};
  const show=async()=>{const im=imgs[i],x=list[i];try{await im.decode()}catch(e){}
   if(me!=run)return;
   im.className=im.naturalHeight>im.naturalWidth?'v':'';full.replaceChildren(im);cur=x.title||'';
   title.textContent=cur.toUpperCase();title.style.color=x.color||'#ff0000';
-  if(list.length>1){i=(i+1)%list.length;timer=setTimeout(show,[500,1000,1500][Math.random()*3|0])}};
+  if(list.length>1){i=(i+1)%list.length;timer=setTimeout(show,speeds[Math.random()*speeds.length|0])}};
  show();
 }
 function contact(t){
