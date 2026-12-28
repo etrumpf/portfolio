@@ -131,6 +131,12 @@
       "photo_mobile": "",
       "title": "",
       "color": "#ff0000"
+    },
+    {
+      "photo": "/uploads/0-HOMEPAGE_22.webp",
+      "photo_mobile": "",
+      "title": "MIAMI",
+      "color": "#ff00ff"
     }
   ],
   "speeds": "0,1 ; 0,3 ; 1",
