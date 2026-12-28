@@ -7,8 +7,8 @@
     },
     {
       "photo": "/uploads/0-HOMEPAGE_2.webp",
-      "title": "",
-      "color": "#ff0000"
+      "title": "MONTRÉAL",
+      "color": "#e6ff00"
     },
     {
       "photo": "/uploads/1-SOMEWHERE_7.webp",
@@ -17,8 +17,8 @@
     },
     {
       "photo": "/uploads/2-NOWHERE_7.webp",
-      "title": "",
-      "color": "#ff0000"
+      "title": "NOWHERE",
+      "color": "#ff00ff"
     },
     {
       "photo": "/uploads/2-NOWHERE_15.webp",
@@ -37,8 +37,8 @@
     },
     {
       "photo": "/uploads/0-HOMEPAGE_8.webp",
-      "title": "",
-      "color": "#ff0000"
+      "title": "NOWHERE",
+      "color": "#ff00ff"
     },
     {
       "photo": "/uploads/3-ELSEWHERE_7.webp",
@@ -52,8 +52,8 @@
     },
     {
       "photo": "/uploads/0-HOMEPAGE_11.webp",
-      "title": "",
-      "color": "#ff0000"
+      "title": "SOMEWHERE",
+      "color": "#0000ff"
     },
     {
       "photo": "/uploads/3-ELSEWHERE_6.webp",
@@ -77,17 +77,17 @@
     },
     {
       "photo": "/uploads/0-HOMEPAGE_16.webp",
-      "title": "",
-      "color": "#ff0000"
+      "title": "EVERYWHERE",
+      "color": "#00ff00"
     },
     {
       "photo": "/uploads/3-ELSEWHERE_16.webp",
-      "title": "",
-      "color": "#ff0000"
+      "title": "NICE",
+      "color": "#e6ff00"
     },
     {
       "photo": "/uploads/0-HOMEPAGE_18.webp",
-      "title": "",
+      "title": "PARIS",
       "color": "#ff0000"
     },
     {
@@ -97,8 +97,8 @@
     },
     {
       "photo": "/uploads/0-HOMEPAGE_20.webp",
-      "title": "",
-      "color": "#ff0000"
+      "title": "NEW YORK",
+      "color": "#00ff00"
     },
     {
       "photo": "/uploads/0-HOMEPAGE_21.webp",
