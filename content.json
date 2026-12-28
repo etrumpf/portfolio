@@ -17,7 +17,7 @@
     },
     {
       "photo": "/uploads/2-NOWHERE_7.webp",
-      "title": "NOWHERE",
+      "title": "",
       "color": "#ff00ff"
     },
     {
@@ -197,7 +197,7 @@
       "in_home": false
     },
     {
-      "name": "Everywhere",
+      "name": "Anywhere",
       "column": "left",
       "color": "#e6ff00",
       "photos": [
