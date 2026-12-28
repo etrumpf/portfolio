@@ -2,106 +2,127 @@
   "home": [
     {
       "photo": "/uploads/1-SOMEWHERE_6.webp",
+      "photo_mobile": "/uploads/0b-HOMEPAGE-MOB-SWAP_.webp",
       "title": "",
       "color": "#ff0000"
     },
     {
       "photo": "/uploads/0-HOMEPAGE_2.webp",
+      "photo_mobile": "",
       "title": "MONTRÉAL",
       "color": "#e6ff00"
     },
     {
       "photo": "/uploads/1-SOMEWHERE_7.webp",
+      "photo_mobile": "/uploads/0b-HOMEPAGE-MOB-SWAP_3.webp",
       "title": "",
       "color": "#ff0000"
     },
     {
       "photo": "/uploads/2-NOWHERE_7.webp",
+      "photo_mobile": "/uploads/0b-HOMEPAGE-MOB-SWAP_4.webp",
       "title": "",
       "color": "#ff00ff"
     },
     {
       "photo": "/uploads/2-NOWHERE_15.webp",
+      "photo_mobile": "",
       "title": "",
       "color": "#ff0000"
     },
     {
       "photo": "/uploads/0-HOMEPAGE_6.webp",
+      "photo_mobile": "/uploads/0b-HOMEPAGE-MOB-SWAP_6.webp",
       "title": "",
       "color": "#ff0000"
     },
     {
       "photo": "/uploads/0-HOMEPAGE_7.webp",
+      "photo_mobile": "/uploads/0b-HOMEPAGE-MOB-SWAP_7.webp",
       "title": "",
       "color": "#ff0000"
     },
     {
       "photo": "/uploads/0-HOMEPAGE_8.webp",
+      "photo_mobile": "",
       "title": "NOWHERE",
       "color": "#ff00ff"
     },
     {
       "photo": "/uploads/3-ELSEWHERE_7.webp",
+      "photo_mobile": "/uploads/0b-HOMEPAGE-MOB-SWAP_9.webp",
       "title": "",
       "color": "#ff0000"
     },
     {
       "photo": "/uploads/0-HOMEPAGE_10.webp",
+      "photo_mobile": "",
       "title": "",
       "color": "#ff0000"
     },
     {
       "photo": "/uploads/0-HOMEPAGE_11.webp",
+      "photo_mobile": "/uploads/0b-HOMEPAGE-MOB-SWAP_11.webp",
       "title": "SOMEWHERE",
       "color": "#0000ff"
     },
     {
       "photo": "/uploads/3-ELSEWHERE_6.webp",
+      "photo_mobile": "",
       "title": "",
       "color": "#ff0000"
     },
     {
       "photo": "/uploads/0-HOMEPAGE_13.webp",
+      "photo_mobile": "/uploads/0b-HOMEPAGE-MOB-SWAP_13.webp",
       "title": "",
       "color": "#ff0000"
     },
     {
       "photo": "/uploads/3-ELSEWHERE_11.webp",
+      "photo_mobile": "",
       "title": "ELSEWHERE",
       "color": "#00ffff"
     },
     {
       "photo": "/uploads/2-NOWHERE_12.webp",
+      "photo_mobile": "/uploads/0b-HOMEPAGE-MOB-SWAP_15.webp",
       "title": "",
       "color": "#ff0000"
     },
     {
       "photo": "/uploads/0-HOMEPAGE_16.webp",
+      "photo_mobile": "",
       "title": "ANYWHERE",
       "color": "#00ff00"
     },
     {
       "photo": "/uploads/3-ELSEWHERE_16.webp",
+      "photo_mobile": "/uploads/0b-HOMEPAGE-MOB-SWAP_17.webp",
       "title": "NICE",
       "color": "#e6ff00"
     },
     {
       "photo": "/uploads/0-HOMEPAGE_18.webp",
+      "photo_mobile": "",
       "title": "PARIS",
       "color": "#ff0000"
     },
     {
       "photo": "/uploads/3-ELSEWHERE_17.webp",
+      "photo_mobile": "",
       "title": "",
       "color": "#ff0000"
     },
     {
       "photo": "/uploads/0-HOMEPAGE_20.webp",
+      "photo_mobile": "/uploads/0b-HOMEPAGE-MOB-SWAP_20.webp",
       "title": "NEW YORK",
       "color": "#00ff00"
     },
     {
       "photo": "/uploads/0-HOMEPAGE_21.webp",
+      "photo_mobile": "",
       "title": "",
       "color": "#ff0000"
     }
