@@ -29,8 +29,8 @@ form label+label{top:275px}
 input,textarea{font:inherit;color:#fff;background:none;border:0;outline:0;width:100%;caret-color:#fff}
 input:focus,textarea:focus{border-bottom:1px solid #7d7d7d}
 textarea{height:410px;resize:none;display:block;margin-top:8px}
-#send{position:absolute;right:0;bottom:40px;color:#7d7d7d;font:inherit}
-#msg{position:absolute;left:0;bottom:60px;font-size:var(--fs);color:#7d7d7d}
+#send{position:absolute;left:0;bottom:40px;color:#fff;font:inherit}
+#msg{position:absolute;right:0;bottom:60px;font-size:var(--fs);color:#7d7d7d}
 .m #name,.m #photo{left:17px}.m #photo{left:50%}.m #name,.m #photo,.m #top{top:22px}
 .m #top{right:17px;flex-direction:column;align-items:flex-end;gap:9px}.m #lang{order:-1}
 .m .col{line-height:23px}.m .many{line-height:20px}.m #l{left:17px}.m #r{right:17px}
@@ -80,6 +80,10 @@ img{-webkit-user-drag:none;-webkit-touch-callout:none;user-select:none;pointer-e
 #mm footer{margin-top:auto;padding-top:20px;text-align:center;font-size:9px}
 #s #close,#s #mm .x{color:#7d7d7d}
 @media (hover:hover){#s #burger:hover,#s #close:hover,#s #mm .x:hover{color:#00ff00}}
+.snd svg{width:8px;height:10px;fill:none;stroke:currentColor;stroke-width:2;vertical-align:-1px;overflow:visible}
+.snd .pa,.playing .snd .pl{display:none}.playing .snd .pa{display:inline}
+#mm .snd svg{width:16px;height:20px;vertical-align:-3px}
+@media (hover:hover){#s .snd:hover,#s #send:hover{color:#00ff00}}
 </style></head><body><div id="s"></div>
 <script>
 const $=q=>document.querySelector(q),s=$('#s');
@@ -88,6 +92,17 @@ fr:{p:'profil',ph:'photographie',o:'EN',c:'Tous droits réservés.',send:'envoye
 let D,lang='en',timer,run=0,keys;
 try{lang=localStorage.getItem('lang')||'en'}catch(e){}
 const slug=n=>n.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-');
+let ac,wanted=true;try{wanted=localStorage.getItem('son')!='off'}catch(e){}
+const file=fetch('musique.mp3').then(r=>r.ok?r.arrayBuffer():Promise.reject());file.catch(()=>{});
+function sync(){document.body.classList.toggle('playing',wanted&&ac?.state=='running')}
+function play(){if(!ac){const C=window.AudioContext||window.webkitAudioContext;ac=new C();ac.onstatechange=sync;
+ file.then(b=>ac.decodeAudioData(b)).then(buffer=>{const n=ac.createBufferSource();Object.assign(n,{buffer,loop:true,loopStart:1,loopEnd:48});n.connect(ac.destination);n.start(0,1)}).catch(()=>{})}
+ ac.resume().then(sync)}
+function toggle(){wanted=!document.body.classList.contains('playing');try{localStorage.setItem('son',wanted?'on':'off')}catch(e){}wanted?play():ac?.suspend().then(sync);sync()}
+const first=e=>{if(wanted&&ac?.state!='running'&&!e.target.closest?.('.snd'))play()};
+addEventListener('click',first,true);addEventListener('keydown',first,true);
+function snd(cls){const b=el('button',{className:'snd '+cls,ariaLabel:'music: play / pause',onclick:toggle});
+ b.innerHTML='<svg class="pa" viewBox="0 0 16 20"><path d="M1.5 0V20M14.5 0V20"/></svg><svg class="pl" viewBox="0 0 16 20"><path d="M1 1L15 10L1 19Z"/></svg>';return b}
 function el(tag,props={},...kids){const e=Object.assign(document.createElement(tag),props);e.append(...kids);return e}
 function fit(){const m=innerWidth<innerHeight&&innerWidth<900,k=Math.min(innerWidth/(m?402:1440),innerHeight/(m?874:1024));
 document.body.classList.toggle('m',m);
@@ -104,12 +119,12 @@ function render(){
  const name=link('eric trumpf','');name.id='name';name.className='p';
  const ph=link(t.ph,'');ph.id='photo';ph.className='p';
  const lb=el('button',{id:'lang',textContent:t.o,onclick(){lang=lang=='en'?'fr':'en';try{localStorage.setItem('lang',lang)}catch(e){}render()}});
- s.replaceChildren(name,ph,el('div',{id:'top',className:'p'},link(t.p,'profile',h=='profile'),link('contact','contact',h=='contact'),lb),
+ s.replaceChildren(name,ph,el('div',{id:'top',className:'p'},link(t.p,'profile',h=='profile'),link('contact','contact',h=='contact'),snd(''),lb),
   list('left','l'),list('right','r'),el('div',{id:'copy',className:'p',textContent:`© 2027 Eric Trumpf. ${t.c}`}));
  const menu=on=>document.body.classList.toggle('menu',on),item=(txt,to)=>{const a=link(txt,to,h==to);a.classList.add('it');return a};
  s.append(el('button',{id:'burger',ariaLabel:'menu',onclick:()=>menu(true)}),el('div',{id:'mm'},
   el('div',{className:'hd'},link('eric trumpf',''),link(t.ph,''),el('button',{className:'x',ariaLabel:'close menu',onclick:()=>menu(false)})),
-  el('nav',{},item(t.p,'profile'),item('contact','contact'),el('button',{className:'it',textContent:t.o,onclick:()=>lb.click()})),
+  el('nav',{},item(t.p,'profile'),item('contact','contact'),snd('it'),el('button',{className:'it',textContent:t.o,onclick:()=>lb.click()})),
   el('h2',{textContent:'COLLECTIONS'}),
   el('nav',{className:'cols'},...['left','right'].flatMap(side=>D.collections.filter(c=>c.column==side).slice(0,7)).map(c=>item(c.name,slug(c.name)))),
   el('footer',{textContent:`© 2027 Eric Trumpf. ${t.c}`})));
