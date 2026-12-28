@@ -25,6 +25,7 @@ collections:
             summary: "{{title}}"
             fields:
               - { name: photo, label: Photo, widget: image }
+              - { name: photo_mobile, label: Photo mobile (facultative), widget: image, required: false }
               - { name: title, label: Titre affiché sur la photo, widget: string, required: false }
               - { name: color, label: Couleur du titre, widget: select, default: "#ff0000", options: ["#ff0000", "#00ff00", "#0000ff", "#e6ff00", "#00ffff", "#ff00ff"] }
           - { name: speeds, label: "Durées d'affichage à l'accueil, en secondes", hint: "Exemple : 0,5 ; 1 ; 1,5", widget: string, required: false }
