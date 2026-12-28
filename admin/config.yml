@@ -37,7 +37,7 @@ collections:
             fields:
               - { name: name, label: Nom, widget: string }
               - { name: column, label: "Colonne (7 maximum par côté)", widget: select, options: [{label: Gauche, value: left}, {label: Droite, value: right}] }
-              - { name: color, label: Couleur du titre, widget: select, options: ["#ff0000", "#00ff00", "#0000ff", "#e6ff00", "#00ffff", "#ff00ff"] }
+              - { name: color, label: Couleur du titre, widget: select, options: [{label: "🟥 Rouge", value: "#ff0000"}, {label: "🟩 Vert", value: "#00ff00"}, {label: "🟦 Bleu", value: "#0000ff"}, {label: "🟨 Jaune", value: "#e6ff00"}, {label: "🩵 Cyan", value: "#00ffff"}, {label: "🩷 Magenta", value: "#ff00ff"}] }
               - { name: photos, label: "Photos (glisser pour changer l'ordre)", widget: image, multiple: true, required: false }
           - name: about
             label: Bio
