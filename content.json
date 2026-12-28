@@ -106,6 +106,7 @@
       "color": "#ff0000"
     }
   ],
+  "speeds": "0,3 ; 0,6 ; 1",
   "collections": [
     {
       "name": "Somewhere",
