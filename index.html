@@ -63,6 +63,9 @@ img{-webkit-user-drag:none;-webkit-touch-callout:none;user-select:none;pointer-e
 .m.coll .nav{top:auto;bottom:20px}.m.coll #prev{left:17px}.m.coll #next{right:17px}
 .home #s .p,.home #s a,.home #s button{color:#fff}
 @media (hover:hover){.home #s .col a{transition:transform .2s ease,color .2s ease}.home #s .col a:hover{color:#00ff00}}
+@media (hover:hover){.home #s #name,.home #s #photo,.home #s #top a,.home #s #top button{transition:transform .2s ease,color .2s ease}
+.home #s #name:hover,.home #s #top a:hover,.home #s #top button:hover{transform:scale(1.2);color:#00ff00}
+.home #s #name{transform-origin:left center}.home #s #photo:hover{transform:translateX(-50%) scale(1.2);color:#00ff00}}
 </style></head><body><div id="s"></div>
 <script>
 const $=q=>document.querySelector(q),s=$('#s');
