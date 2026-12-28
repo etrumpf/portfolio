@@ -50,7 +50,7 @@ img{-webkit-user-drag:none;-webkit-touch-callout:none;user-select:none;pointer-e
 #close,#burger,#mm{display:none}
 @media (hover:hover){.col a{transition:transform .2s ease}.col a:hover{transform:scale(1.2)}#l a{transform-origin:left center}#r a{transform-origin:right center}}
 .m.coll .p,.m.coll #top{display:none}
-#close::before,#close::after,#mm .x::before,#mm .x::after{content:'';position:absolute;width:12px;height:1px;background:#7d7d7d;transform:rotate(45deg)}
+#close::before,#close::after,#mm .x::before,#mm .x::after{content:'';position:absolute;width:12px;height:1px;background:currentColor;transform:rotate(45deg)}
 #close::after,#mm .x::after{transform:rotate(-45deg)}
 .m.coll #close{display:flex;align-items:center;justify-content:center;position:absolute;right:1px;top:4px;width:44px;height:44px;z-index:4}
 .m.coll #box{left:0;top:60px;width:100%;height:calc(100% - 158px)}
@@ -78,6 +78,8 @@ img{-webkit-user-drag:none;-webkit-touch-callout:none;user-select:none;pointer-e
 #s #mm a,#s #mm button{text-shadow:none}
 #s #mm .hd a{color:#7d7d7d}
 #mm footer{margin-top:auto;padding-top:20px;text-align:center;font-size:9px}
+#s #close,#s #mm .x{color:#7d7d7d}
+@media (hover:hover){#s #burger:hover,#s #close:hover,#s #mm .x:hover{color:#00ff00}}
 </style></head><body><div id="s"></div>
 <script>
 const $=q=>document.querySelector(q),s=$('#s');
