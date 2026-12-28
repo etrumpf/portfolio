@@ -1,17 +1,12 @@
 {
   "home": [
     {
-      "photo": "/uploads/1-SOMEWHERE_2.webp",
-      "title": "NEW YORK",
-      "color": "#00ff00"
-    },
-    {
       "photo": "/uploads/1-SOMEWHERE_6.webp",
       "title": "",
       "color": "#ff0000"
     },
     {
-      "photo": "/uploads/1-SOMEWHERE_5.webp",
+      "photo": "/uploads/0-HOMEPAGE_2.webp",
       "title": "",
       "color": "#ff0000"
     },
@@ -26,7 +21,52 @@
       "color": "#ff0000"
     },
     {
-      "photo": "/uploads/1-SOMEWHERE_13.webp",
+      "photo": "/uploads/2-NOWHERE_15.webp",
+      "title": "",
+      "color": "#ff0000"
+    },
+    {
+      "photo": "/uploads/0-HOMEPAGE_6.webp",
+      "title": "",
+      "color": "#ff0000"
+    },
+    {
+      "photo": "/uploads/0-HOMEPAGE_7.webp",
+      "title": "",
+      "color": "#ff0000"
+    },
+    {
+      "photo": "/uploads/0-HOMEPAGE_8.webp",
+      "title": "",
+      "color": "#ff0000"
+    },
+    {
+      "photo": "/uploads/3-ELSEWHERE_7.webp",
+      "title": "",
+      "color": "#ff0000"
+    },
+    {
+      "photo": "/uploads/0-HOMEPAGE_10.webp",
+      "title": "",
+      "color": "#ff0000"
+    },
+    {
+      "photo": "/uploads/0-HOMEPAGE_11.webp",
+      "title": "",
+      "color": "#ff0000"
+    },
+    {
+      "photo": "/uploads/3-ELSEWHERE_6.webp",
+      "title": "",
+      "color": "#ff0000"
+    },
+    {
+      "photo": "/uploads/0-HOMEPAGE_13.webp",
+      "title": "",
+      "color": "#ff0000"
+    },
+    {
+      "photo": "/uploads/3-ELSEWHERE_11.webp",
       "title": "",
       "color": "#ff0000"
     },
@@ -36,14 +76,34 @@
       "color": "#ff0000"
     },
     {
-      "photo": "/uploads/1-SOMEWHERE_16.webp",
+      "photo": "/uploads/0-HOMEPAGE_16.webp",
       "title": "",
       "color": "#ff0000"
     },
     {
-      "photo": "/uploads/2-NOWHERE_18.webp",
-      "title": "NOWHERE",
-      "color": "#ff00ff"
+      "photo": "/uploads/3-ELSEWHERE_16.webp",
+      "title": "",
+      "color": "#ff0000"
+    },
+    {
+      "photo": "/uploads/0-HOMEPAGE_18.webp",
+      "title": "",
+      "color": "#ff0000"
+    },
+    {
+      "photo": "/uploads/3-ELSEWHERE_17.webp",
+      "title": "",
+      "color": "#ff0000"
+    },
+    {
+      "photo": "/uploads/0-HOMEPAGE_20.webp",
+      "title": "",
+      "color": "#ff0000"
+    },
+    {
+      "photo": "/uploads/0-HOMEPAGE_21.webp",
+      "title": "",
+      "color": "#ff0000"
     }
   ],
   "collections": [
