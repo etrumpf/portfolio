@@ -263,7 +263,10 @@
       "name": "Portraits",
       "column": "left",
       "color": "#00ffff",
-      "photos": [],
+      "photos": [
+        "/uploads/5-PORTRAITS_.webp",
+        "/uploads/5-PORTRAITS_2.webp"
+      ],
       "in_home": false
     }
   ],
