@@ -93,8 +93,8 @@ img{-webkit-user-drag:none;-webkit-touch-callout:none;user-select:none;pointer-e
 </style></head><body><div id="s"></div>
 <script>
 const $=q=>document.querySelector(q),s=$('#s');
-const T={en:{p:'profile',ph:'photography',o:'FR',c:'All rights reserved.',send:'send',ok:'Thank you, your message has been sent.',ko:'Sending failed. Please try again.'},
-fr:{p:'profil',ph:'photographie',o:'EN',c:'Tous droits réservés.',send:'envoyer',ok:'Merci, votre message a bien été envoyé.',ko:'L’envoi a échoué. Veuillez réessayer.'}};
+const T={en:{p:'profile',ph:'stills',o:'FR',c:'All rights reserved.',send:'send',ok:'Thank you, your message has been sent.',ko:'Sending failed. Please try again.'},
+fr:{p:'profil',ph:'stills',o:'EN',c:'Tous droits réservés.',send:'envoyer',ok:'Merci, votre message a bien été envoyé.',ko:'L’envoi a échoué. Veuillez réessayer.'}};
 let D,lang='en',timer,run=0,keys;
 try{lang=localStorage.getItem('lang')||'en'}catch(e){}
 const slug=n=>n.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-');
