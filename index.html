@@ -22,7 +22,7 @@ a,button{color:#7d7d7d;text-decoration:none;font:inherit;background:none;border:
 .nav{position:absolute;top:50%;margin-top:-22px;display:flex;align-items:center;gap:6px;font-size:12px}
 .nav b{font-weight:400;font-size:36px;color:#d2d2d2;min-width:41px}
 #prev{left:20px}#next{right:20px}
-.txt{position:absolute;left:calc(50% - 464px);top:calc(50% - 464px);width:928px;height:928px;color:#fff;font-size:49px;font-weight:500;line-height:1.18}
+.txt{position:absolute;left:calc(50% - 464px);top:calc(50% - 464px);width:928px;height:928px;color:#fff;font-size:70px;font-weight:500;line-height:1.18}
 .txt p{white-space:pre-line}
 form label{display:block;position:absolute;left:0;top:90px;width:100%}
 form label+label{top:275px}
@@ -38,7 +38,7 @@ textarea{height:410px;resize:none;display:block;margin-top:8px}
 .m #box{left:calc(50% - 184px);top:calc(50% - 327px);width:368px;height:552px}
 .m #title{font-size:70px}
 .m .nav{top:calc(50% + 236px);margin:0}.m #prev{left:calc(50% - 184px)}.m #next{right:calc(50% - 184px)}
-.m .txt{left:calc(50% - 184px);top:calc(50% - 307px);width:368px;height:552px;font-size:26px}
+.m .txt{left:calc(50% - 184px);top:calc(50% - 307px);width:368px;height:552px;font-size:40px}
 .m form label{top:40px}.m form label+label{top:140px}
 .m textarea{height:290px}.m #send,.m #msg{bottom:20px}
 img{-webkit-user-drag:none;-webkit-touch-callout:none;user-select:none;pointer-events:none}
@@ -88,6 +88,8 @@ img{-webkit-user-drag:none;-webkit-touch-callout:none;user-select:none;pointer-e
 .dark #s #name:hover,.dark #s #top a:hover,.dark #s #top button:hover,.dark #s .col a:hover{transform:scale(1.2);color:#00ff00}
 .dark #s #name{transform-origin:left center}.dark #s #photo:hover{transform:translateX(-50%) scale(1.2);color:#00ff00}}
 .m.home .col{display:none}
+.about{display:flex;flex-direction:column;justify-content:safe center;overflow-y:auto}
+.m .about{top:80px;height:calc(100% - 224px)}
 </style></head><body><div id="s"></div>
 <script>
 const $=q=>document.querySelector(q),s=$('#s');
@@ -132,7 +134,7 @@ function render(){
   el('h2',{textContent:'COLLECTIONS'}),
   el('nav',{className:'cols'},...['left','right'].flatMap(side=>D.collections.filter(c=>c.column==side).slice(0,7)).map(c=>item(c.name,slug(c.name)))),
   el('footer',{textContent:`© 2027 Eric Trumpf. ${t.c}`})));
- if(h=='profile')return s.append(el('div',{className:'txt'},el('p',{textContent:D.about[lang]})));
+ if(h=='profile')return s.append(el('div',{className:'txt about'},el('p',{textContent:D.about[lang]})));
  if(h=='contact')return contact(t);
  if(!h)return home(me);
  s.append(el('a',{id:'close',href:'#',ariaLabel:'close'}));
