@@ -25,6 +25,7 @@ collections:
             summary: "{{title}}"
             fields:
               - { name: photo, label: Photo, widget: image }
+              - { name: extras, label: "Pages [+] (photos en situation)", label_singular: "Page [+]", widget: list, required: false, fields: [{ name: photo, label: "Photo concernée (la même que dans la collection)", widget: image }, { name: images, label: Photos en situation, widget: image, multiple: true }, { name: text_fr, label: Texte français, widget: text, required: false }, { name: text_en, label: Texte anglais, widget: text, required: false }] }
               - { name: photo_mobile, label: Photo mobile (facultative), widget: image, required: false }
               - { name: title, label: Titre affiché sur la photo, widget: string, required: false }
               - { name: color, label: Couleur du titre, widget: select, default: "#ff0000", options: [{label: "🟥 Rouge", value: "#ff0000"}, {label: "🟩 Vert", value: "#00ff00"}, {label: "🟦 Bleu", value: "#0000ff"}, {label: "🟨 Jaune", value: "#e6ff00"}, {label: "🩵 Cyan", value: "#00ffff"}, {label: "🩷 Magenta", value: "#ff00ff"}] }
