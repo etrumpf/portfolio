@@ -101,6 +101,8 @@ img{-webkit-user-drag:none;-webkit-touch-callout:none;user-select:none;pointer-e
 .m #pics{left:0;bottom:auto;height:calc(100% - 272px)}
 .m #story{left:17px;width:calc(100% - 34px);top:calc(100% - 238px);bottom:40px;max-height:none}
 @media (hover:hover){#s #plus:hover,#s #back:hover{color:#00ff00}}
+@media (hover:hover){#plus{transition:transform .2s ease,color .2s ease;transform-origin:right center}#s #plus:hover{color:#00ff00;transform:translateX(-100%) scale(1.5)}}
+@media (hover:hover){.m #plus{transform-origin:center}body.m #s #plus:hover{transform:translateX(-50%) scale(1.5)}}
 </style></head><body><div id="s"></div>
 <script>
 const $=q=>document.querySelector(q),s=$('#s');
