@@ -147,55 +147,123 @@
       "color": "#ff0000",
       "photos": [
         {
-          "photo": "/uploads/1-SOMEWHERE_1.webp"
+          "photo": "/uploads/1-SOMEWHERE_1.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/1-SOMEWHERE_2.webp"
+          "photo": "/uploads/1-SOMEWHERE_2.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/1-SOMEWHERE_3.webp"
+          "photo": "/uploads/1-SOMEWHERE_3.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/1-SOMEWHERE_4.webp"
+          "photo": "/uploads/1-SOMEWHERE_4.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/1-SOMEWHERE_5.webp"
+          "photo": "/uploads/1-SOMEWHERE_5.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/1-SOMEWHERE_6.webp"
+          "photo": "/uploads/1-SOMEWHERE_6.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/1-SOMEWHERE_7.webp"
+          "photo": "/uploads/1-SOMEWHERE_7.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/1-SOMEWHERE_8.webp"
+          "photo": "/uploads/1-SOMEWHERE_8.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/1-SOMEWHERE_9-1.webp"
+          "photo": "/uploads/1-SOMEWHERE_9-1.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/1-SOMEWHERE_10.webp"
+          "photo": "/uploads/1-SOMEWHERE_10.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/1-SOMEWHERE_11.webp"
+          "photo": "/uploads/1-SOMEWHERE_11.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/1-SOMEWHERE_12.webp"
+          "photo": "/uploads/1-SOMEWHERE_12.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/1-SOMEWHERE_13.webp"
+          "photo": "/uploads/1-SOMEWHERE_13.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/1-SOMEWHERE_14.webp"
+          "photo": "/uploads/1-SOMEWHERE_14.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/1-SOMEWHERE_15.webp"
+          "photo": "/uploads/1-SOMEWHERE_15.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/1-SOMEWHERE_16.webp"
+          "photo": "/uploads/1-SOMEWHERE_16.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/1-SOMEWHERE_17.webp"
+          "photo": "/uploads/1-SOMEWHERE_17.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         }
       ],
       "in_home": false
@@ -206,64 +274,144 @@
       "color": "#00ff00",
       "photos": [
         {
-          "photo": "/uploads/2-NOWHERE_1.webp"
+          "photo": "/uploads/2-NOWHERE_1.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/2-NOWHERE_2.webp"
+          "photo": "/uploads/2-NOWHERE_2.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/2-NOWHERE_3.webp"
+          "photo": "/uploads/2-NOWHERE_3.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/2-NOWHERE_4.webp"
+          "photo": "/uploads/2-NOWHERE_4.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/2-NOWHERE_5.webp"
+          "photo": "/uploads/2-NOWHERE_5.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/2-NOWHERE_6.webp"
+          "photo": "/uploads/2-NOWHERE_6.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/2-NOWHERE_7.webp"
+          "photo": "/uploads/2-NOWHERE_7.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/2-NOWHERE_8.webp"
+          "photo": "/uploads/2-NOWHERE_8.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/2-NOWHERE_9.webp"
+          "photo": "/uploads/2-NOWHERE_9.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/2-NOWHERE_10.webp"
+          "photo": "/uploads/2-NOWHERE_10.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/2-NOWHERE_11.webp"
+          "photo": "/uploads/2-NOWHERE_11.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/2-NOWHERE_12.webp"
+          "photo": "/uploads/2-NOWHERE_12.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/2-NOWHERE_13.webp"
+          "photo": "/uploads/2-NOWHERE_13.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/2-NOWHERE_14.webp"
+          "photo": "/uploads/2-NOWHERE_14.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/2-NOWHERE_15.webp"
+          "photo": "/uploads/2-NOWHERE_15.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/2-NOWHERE_16.webp"
+          "photo": "/uploads/2-NOWHERE_16.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/2-NOWHERE_17.webp"
+          "photo": "/uploads/2-NOWHERE_17.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/2-NOWHERE_18.webp"
+          "photo": "/uploads/2-NOWHERE_18.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/2-NOWHERE_19.webp"
+          "photo": "/uploads/2-NOWHERE_19.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/2-NOWHERE_20.webp"
+          "photo": "/uploads/2-NOWHERE_20.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         }
       ],
       "in_home": false
@@ -274,85 +422,193 @@
       "color": "#0000ff",
       "photos": [
         {
-          "photo": "/uploads/3-ELSEWHERE_1.webp"
+          "photo": "/uploads/3-ELSEWHERE_1.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/3-ELSEWHERE_2.webp"
+          "photo": "/uploads/3-ELSEWHERE_2.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/3-ELSEWHERE_3.webp"
+          "photo": "/uploads/3-ELSEWHERE_3.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/3-ELSEWHERE_4.webp"
+          "photo": "/uploads/3-ELSEWHERE_4.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/3-ELSEWHERE_5.webp"
+          "photo": "/uploads/3-ELSEWHERE_5.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/3-ELSEWHERE_6.webp"
+          "photo": "/uploads/3-ELSEWHERE_6.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/3-ELSEWHERE_7.webp"
+          "photo": "/uploads/3-ELSEWHERE_7.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/3-ELSEWHERE_8.webp"
+          "photo": "/uploads/3-ELSEWHERE_8.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/3-ELSEWHERE_9.webp"
+          "photo": "/uploads/3-ELSEWHERE_9.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/3-ELSEWHERE_10.webp"
+          "photo": "/uploads/3-ELSEWHERE_10.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/3-ELSEWHERE_11.webp"
+          "photo": "/uploads/3-ELSEWHERE_11.webp",
+          "context_desktop": "/uploads/WOMEN_DESK.webp",
+          "context_mobile": "/uploads/WOMEN_MOB.webp",
+          "text_fr": "Ladies\n\nPeut-être n'appartenons-nous jamais vraiment à l'époque dans laquelle nous vivons. Nous portons en nous des fragments d'autres temps, de vieilles habitudes, des aspirations oubliées et des versions de nous-mêmes qui refusent de vieillir.\nLa vie a quelque chose de merveilleusement imprévisible. Les gens se croisent, s'éloignent, suivent leurs envies et poursuivent leur chemin, souvent sans savoir quel rôle ils jouent dans l'histoire de quelqu'un d'autre.\nLa vie suit rarement un scénario. Heureusement, certains de ses moments les plus intéressants surviennent lorsque personne ne semble y prêter attention.\nAprès tout, la réalité n'a jamais eu le monopole des histoires.",
+          "text_en": "Ladies\n\nPerhaps we never really belong to the time we live in. We carry fragments of other eras, old habits, forgotten ambitions and versions of ourselves that refuse to grow old.\nThere is something wonderfully unpredictable about the way life unfolds. People cross paths, drift apart, follow their whims and carry on, often without knowing what part they play in someone else's story.\nLife rarely follows a script. Fortunately, some of its most interesting moments happen when nobody seems to be paying attention.\nAfter all, reality has never had a monopoly on stories."
         },
         {
-          "photo": "/uploads/3-ELSEWHERE_12.webp"
+          "photo": "/uploads/3-ELSEWHERE_12.webp",
+          "context_desktop": "/uploads/WOMEN_DESK.webp",
+          "context_mobile": "/uploads/WOMEN_MOB.webp",
+          "text_fr": "Ladies\n\nPeut-être n'appartenons-nous jamais vraiment à l'époque dans laquelle nous vivons. Nous portons en nous des fragments d'autres temps, de vieilles habitudes, des aspirations oubliées et des versions de nous-mêmes qui refusent de vieillir.\nLa vie a quelque chose de merveilleusement imprévisible. Les gens se croisent, s'éloignent, suivent leurs envies et poursuivent leur chemin, souvent sans savoir quel rôle ils jouent dans l'histoire de quelqu'un d'autre.\nLa vie suit rarement un scénario. Heureusement, certains de ses moments les plus intéressants surviennent lorsque personne ne semble y prêter attention.\nAprès tout, la réalité n'a jamais eu le monopole des histoires.",
+          "text_en": "Ladies\n\nPerhaps we never really belong to the time we live in. We carry fragments of other eras, old habits, forgotten ambitions and versions of ourselves that refuse to grow old.\nThere is something wonderfully unpredictable about the way life unfolds. People cross paths, drift apart, follow their whims and carry on, often without knowing what part they play in someone else's story.\nLife rarely follows a script. Fortunately, some of its most interesting moments happen when nobody seems to be paying attention.\nAfter all, reality has never had a monopoly on stories."
         },
         {
-          "photo": "/uploads/3-ELSEWHERE_13.webp"
+          "photo": "/uploads/3-ELSEWHERE_13.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/3-ELSEWHERE_14.webp"
+          "photo": "/uploads/3-ELSEWHERE_14.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/3-ELSEWHERE_15.webp"
+          "photo": "/uploads/3-ELSEWHERE_15.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/3-ELSEWHERE_16.webp"
+          "photo": "/uploads/3-ELSEWHERE_16.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/3-ELSEWHERE_17.webp"
+          "photo": "/uploads/3-ELSEWHERE_17.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/3-ELSEWHERE_18.webp"
+          "photo": "/uploads/3-ELSEWHERE_18.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/3-ELSEWHERE_19.webp"
+          "photo": "/uploads/3-ELSEWHERE_19.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/3-ELSEWHERE_20.webp"
+          "photo": "/uploads/3-ELSEWHERE_20.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/3-ELSEWHERE_21.webp"
+          "photo": "/uploads/3-ELSEWHERE_21.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/3-ELSEWHERE_22.webp"
+          "photo": "/uploads/3-ELSEWHERE_22.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/3-ELSEWHERE_23.webp"
+          "photo": "/uploads/3-ELSEWHERE_23.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/3-ELSEWHERE_24.webp"
+          "photo": "/uploads/3-ELSEWHERE_24.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/3-ELSEWHERE_25.webp"
+          "photo": "/uploads/3-ELSEWHERE_25.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/3-ELSEWHERE_26.webp"
+          "photo": "/uploads/3-ELSEWHERE_26.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/3-ELSEWHERE_27.webp"
+          "photo": "/uploads/3-ELSEWHERE_27.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         }
       ],
       "in_home": false
@@ -363,70 +619,158 @@
       "color": "#e6ff00",
       "photos": [
         {
-          "photo": "/uploads/4-EVERYWHERE_1.webp"
+          "photo": "/uploads/4-EVERYWHERE_1.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/4-EVERYWHERE_2.webp"
+          "photo": "/uploads/4-EVERYWHERE_2.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/4-EVERYWHERE_3.webp"
+          "photo": "/uploads/4-EVERYWHERE_3.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/4-EVERYWHERE_4.webp"
+          "photo": "/uploads/4-EVERYWHERE_4.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/4-EVERYWHERE_5.webp"
+          "photo": "/uploads/4-EVERYWHERE_5.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/4-EVERYWHERE_6.webp"
+          "photo": "/uploads/4-EVERYWHERE_6.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/4-EVERYWHERE_7.webp"
+          "photo": "/uploads/4-EVERYWHERE_7.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/4-EVERYWHERE_8.webp"
+          "photo": "/uploads/4-EVERYWHERE_8.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/4-EVERYWHERE_9.webp"
+          "photo": "/uploads/4-EVERYWHERE_9.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/4-EVERYWHERE_10.webp"
+          "photo": "/uploads/4-EVERYWHERE_10.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/4-EVERYWHERE_11.webp"
+          "photo": "/uploads/4-EVERYWHERE_11.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/4-EVERYWHERE_12.webp"
+          "photo": "/uploads/4-EVERYWHERE_12.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/4-EVERYWHERE_13.webp"
+          "photo": "/uploads/4-EVERYWHERE_13.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/4-EVERYWHERE_14.webp"
+          "photo": "/uploads/4-EVERYWHERE_14.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/4-EVERYWHERE_15.webp"
+          "photo": "/uploads/4-EVERYWHERE_15.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/4-EVERYWHERE_16.webp"
+          "photo": "/uploads/4-EVERYWHERE_16.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/4-EVERYWHERE_17.webp"
+          "photo": "/uploads/4-EVERYWHERE_17.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/4-EVERYWHERE_18.webp"
+          "photo": "/uploads/4-EVERYWHERE_18.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/4-EVERYWHERE_19.webp"
+          "photo": "/uploads/4-EVERYWHERE_19.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/4-EVERYWHERE_20.webp"
+          "photo": "/uploads/4-EVERYWHERE_20.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/4-EVERYWHERE_21.webp"
+          "photo": "/uploads/4-EVERYWHERE_21.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/4-EVERYWHERE_22.webp"
+          "photo": "/uploads/4-EVERYWHERE_22.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         }
       ],
       "in_home": false
@@ -437,10 +781,18 @@
       "color": "#00ffff",
       "photos": [
         {
-          "photo": "/uploads/5-PORTRAITS_.webp"
+          "photo": "/uploads/5-PORTRAITS_.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         },
         {
-          "photo": "/uploads/5-PORTRAITS_2.webp"
+          "photo": "/uploads/5-PORTRAITS_2.webp",
+          "context_desktop": "",
+          "context_mobile": "",
+          "text_fr": "",
+          "text_en": ""
         }
       ],
       "in_home": false
