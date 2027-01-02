@@ -101,8 +101,6 @@ img{-webkit-user-drag:none;-webkit-touch-callout:none;user-select:none;pointer-e
 .m #pics{left:0;bottom:auto;height:calc(100% - 272px)}
 .m #story{left:17px;width:calc(100% - 34px);top:calc(100% - 238px);bottom:40px;max-height:none}
 @media (hover:hover){#s #plus:hover,#s #back:hover{color:#00ff00}}
-@media (hover:hover){#plus{transition:transform .2s ease,color .2s ease;transform-origin:right center}#s #plus:hover{color:#00ff00;transform:translateX(-100%) scale(1.5)}}
-@media (hover:hover){.m #plus{transform-origin:center}body.m #s #plus:hover{transform:translateX(-50%) scale(1.5)}}
 </style></head><body><div id="s"></div>
 <script>
 const $=q=>document.querySelector(q),s=$('#s');
@@ -131,16 +129,15 @@ function slide(src){const d=el('div',{className:'sl'+(src?'':' empty')});if(src)
 function go(view,src,dir){const old=view.lastChild,n=slide(src);n.style.transform=`translateX(${100*dir}%)`;view.append(n);n.offsetWidth;
 n.style.transform='';old.style.transform=`translateX(${-100*dir}%)`;setTimeout(()=>old.remove(),400)}
 let resume={};
-const items=c=>(c.photos||[]).map(x=>typeof x=='string'?{photo:x}:x).filter(x=>x.photo);
-const situ=x=>x&&(document.body.classList.contains('m')?x.context_mobile||x.context_desktop:x.context_desktop||x.context_mobile);
+const extra=(c,photo)=>(c.extras||[]).find(x=>x.photo==photo&&x.images?.length);
 function render(){
  clearTimeout(timer);run++;keys=null;const me=run,t=T[lang],h=decodeURIComponent(location.hash.slice(1)),dark=h=='profile'||h=='contact';
  document.body.classList.toggle('dark',dark);document.body.classList.toggle('home',!h);document.body.classList.toggle('coll',!!h&&!dark);document.documentElement.lang=lang;
  const [sl,num]=h.split('/');document.body.classList.toggle('more',num!==undefined);
  if(num!==undefined){document.body.classList.remove('coll');
-  const c=D.collections.find(c=>slug(c.name)==sl),x=c&&items(c)[num];if(!situ(x))return void(location.hash=sl);
+  const c=D.collections.find(c=>slug(c.name)==sl),x=c&&extra(c,c.photos?.[num]);if(!x)return void(location.hash=sl);
   resume={[sl]:+num};
-  const pics=el('div',{id:'pics'},el('img',{src:situ(x),alt:''}));
+  const pics=el('div',{id:'pics'},...x.images.map(src=>el('img',{src,alt:''})));
   pics.oncontextmenu=e=>e.preventDefault();
   s.replaceChildren(pics,el('div',{id:'story',textContent:x['text_'+lang]||x.text_en||x.text_fr||''}),el('a',{id:'back',href:'#'+sl,ariaLabel:'close'}),
    el('div',{id:'copy',className:'p',textContent:`© 2027 Eric Trumpf. ${t.c}`}));return}
@@ -163,11 +160,11 @@ function render(){
  if(!h)return home(me);
  s.append(el('a',{id:'close',href:'#',ariaLabel:'close'}));
  const col=D.collections.find(c=>slug(c.name)==h),view=el('div',{id:'view'});s.append(el('div',{id:'box'},view));
- if(col){const p=items(col),n=p.length;let i=resume[h]<n?resume[h]:0;resume={};view.append(slide(p[i]?.photo));
-  const plus=el('a',{id:'plus',textContent:'[+]',ariaLabel:'more'}),more=()=>{plus.hidden=!situ(p[i]);plus.href='#'+h+'/'+i};
+ if(col){const p=col.photos||[],n=p.length;let i=resume[h]<n?resume[h]:0;resume={};view.append(slide(p[i]));
+  const plus=el('a',{id:'plus',textContent:'[+]',ariaLabel:'more'}),more=()=>{plus.hidden=!extra(col,p[i]);plus.href='#'+h+'/'+i};
   s.append(plus);more();if(n<2)return;
   const two=x=>String((x+n)%n+1).padStart(2,'0'),a=el('b'),b=el('b'),up=()=>{a.textContent=two(i-1);b.textContent=two(i+1)};
-  let busy=0;const move=d=>{if(busy)return;busy=1;setTimeout(()=>busy=0,400);i=(i+d+n)%n;go(view,p[i].photo,d);up();more()};
+  let busy=0;const move=d=>{if(busy)return;busy=1;setTimeout(()=>busy=0,400);i=(i+d+n)%n;go(view,p[i],d);up();more()};
   s.append(el('button',{id:'prev',className:'nav',ariaLabel:'previous',onclick:()=>move(-1)},a,'<'),el('button',{id:'next',className:'nav',ariaLabel:'next',onclick:()=>move(1)},'>',b));up();
   keys=move;let x;view.onpointerdown=e=>x=e.clientX;view.onpointerup=e=>{const d=e.clientX-x;if(Math.abs(d)>30)move(d<0?1:-1)};return}
 }
@@ -200,7 +197,7 @@ function contact(t){
   if(!(await r.json()).success)throw 0;f.reset();out.textContent=t.ok}catch(x){out.textContent=t.ko}btn.disabled=false};
  s.append(f);
 }
-addEventListener('resize',()=>{const was=document.body.classList.contains('m');fit();if(D&&(!location.hash.slice(1)||location.hash.includes('/'))&&was!=document.body.classList.contains('m'))render()});addEventListener('contextmenu',e=>{if(e.target.closest('#full,#box'))e.preventDefault()});addEventListener('dragstart',e=>e.preventDefault());addEventListener('hashchange',()=>{document.body.classList.remove('menu');render()});s.addEventListener('click',e=>{if(e.target.closest('a'))document.body.classList.remove('menu')});
+addEventListener('resize',()=>{const was=document.body.classList.contains('m');fit();if(D&&!location.hash.slice(1)&&was!=document.body.classList.contains('m'))render()});addEventListener('contextmenu',e=>{if(e.target.closest('#full,#box'))e.preventDefault()});addEventListener('dragstart',e=>e.preventDefault());addEventListener('hashchange',()=>{document.body.classList.remove('menu');render()});s.addEventListener('click',e=>{if(e.target.closest('a'))document.body.classList.remove('menu')});
 addEventListener('keydown',e=>{if(keys&&e.key=='ArrowRight')keys(1);if(keys&&e.key=='ArrowLeft')keys(-1)});
 fit();fetch('content.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;render()});
 </script></body></html>
